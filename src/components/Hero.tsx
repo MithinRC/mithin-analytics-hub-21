@@ -168,7 +168,7 @@ export function Hero() {
                   {/* Professional Data Metrics */}
                   <div className="grid grid-cols-3 gap-6 mb-6">
                     <div className="text-center group">
-                      <div className="text-3xl font-bold text-data-blue mb-1 group-hover:scale-110 transition-transform">5+</div>
+                      <div className="text-3xl font-bold text-white mb-1 group-hover:scale-110 transition-transform">5+</div>
                       <div className="text-xs text-white/70">Data Projects</div>
                       <div className="w-full bg-white/10 rounded-full h-1 mt-2">
                         <div className="bg-data-blue h-1 rounded-full w-4/5 animate-pulse" />
