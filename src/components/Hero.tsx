@@ -182,7 +182,7 @@ export function Hero() {
                       </div>
                     </div>
                     <div className="text-center group">
-                      <div className="text-3xl font-bold text-chart-purple mb-1 group-hover:scale-110 transition-transform">100%</div>
+                      <div className="text-3xl font-bold text-white mb-1 group-hover:scale-110 transition-transform">100%</div>
                       <div className="text-xs text-white/70">Commitment</div>
                       <div className="w-full bg-white/10 rounded-full h-1 mt-2">
                         <div className="bg-chart-purple h-1 rounded-full w-full animate-pulse animation-delay-400" />
