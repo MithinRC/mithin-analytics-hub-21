@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 const projects = [
   {
     id: 1,
-    title: "Electric Vehicle Analysis",
+    title: "Library Management System",
     description: "Track book availability, status, and pricing using automated queries and dashboards.",
     icon: Database,
     tools: ["SQL", "Database Design", "Query Optimization"],
