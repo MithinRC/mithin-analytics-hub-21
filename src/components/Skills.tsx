@@ -145,30 +145,30 @@ export function Skills() {
           <div className="mt-16 text-center animate-fade-in animation-delay-1000">
             <div className="relative group">
               <div className="absolute -inset-1 bg-gradient-to-r from-accent via-teal to-accent rounded-3xl blur opacity-75 group-hover:opacity-100 transition-opacity duration-300" />
-              <Card className="relative bg-gradient-accent text-white shadow-glow border-0">
+              <Card className="relative bg-dark-surface border border-border/50 text-foreground shadow-card">
                 <CardContent className="py-12">
                   <div className="flex items-center justify-center mb-6">
-                    <div className="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center">
+                    <div className="w-20 h-20 bg-analytics-cyan/20 border border-analytics-cyan/30 rounded-full flex items-center justify-center">
                       <span className="text-4xl">🚀</span>
                     </div>
                   </div>
-                  <h3 className="text-3xl font-bold mb-6">Always Learning</h3>
-                  <p className="text-xl opacity-90 max-w-2xl mx-auto leading-relaxed">
+                  <h3 className="text-3xl font-bold mb-6 text-foreground">Always Learning</h3>
+                  <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
                     Continuously expanding my skill set in emerging data technologies, 
                     machine learning, and advanced analytics to stay ahead in the rapidly evolving data landscape.
                   </p>
                   <div className="flex justify-center space-x-4 mt-8">
                     <div className="flex items-center space-x-2">
-                      <div className="w-2 h-2 bg-white/70 rounded-full animate-pulse" />
-                      <span className="text-white/80 text-sm">Learning</span>
+                      <div className="w-2 h-2 bg-analytics-cyan rounded-full animate-pulse" />
+                      <span className="text-muted-foreground text-sm">Learning</span>
                     </div>
                     <div className="flex items-center space-x-2">
-                      <div className="w-2 h-2 bg-white/70 rounded-full animate-pulse animation-delay-200" />
-                      <span className="text-white/80 text-sm">Growing</span>
+                      <div className="w-2 h-2 bg-analytics-cyan rounded-full animate-pulse animation-delay-200" />
+                      <span className="text-muted-foreground text-sm">Growing</span>
                     </div>
                     <div className="flex items-center space-x-2">
-                      <div className="w-2 h-2 bg-white/70 rounded-full animate-pulse animation-delay-400" />
-                      <span className="text-white/80 text-sm">Innovating</span>
+                      <div className="w-2 h-2 bg-analytics-cyan rounded-full animate-pulse animation-delay-400" />
+                      <span className="text-muted-foreground text-sm">Innovating</span>
                     </div>
                   </div>
                 </CardContent>
