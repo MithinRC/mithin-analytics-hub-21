@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { Menu, X, Mail, Database } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import dataAnalystImage from "@/assets/data-analyst-professional.jpg";
 
 const navigation = [
   { name: "Home", href: "#home" },
@@ -41,14 +40,10 @@ export function Header() {
           {/* Professional Logo */}
           <div className="flex items-center space-x-3 group">
             <div className="relative">
-              <div className="w-12 h-12 rounded-xl overflow-hidden shadow-neon group-hover:scale-110 transition-transform duration-300 border-2 border-gradient-primary">
-                <img 
-                  src={dataAnalystImage} 
-                  alt="Professional Data Analyst" 
-                  className="w-full h-full object-cover"
-                />
+              <div className="w-12 h-12 bg-gradient-primary rounded-xl flex items-center justify-center shadow-neon group-hover:scale-110 transition-transform duration-300">
+                <Database className="w-6 h-6 text-white" />
               </div>
-              <div className="absolute inset-0 bg-gradient-primary rounded-xl blur opacity-30 group-hover:opacity-50 transition-opacity" />
+              <div className="absolute inset-0 bg-gradient-primary rounded-xl blur opacity-60 group-hover:opacity-80 transition-opacity" />
             </div>
             <div className="hidden sm:block">
               <h1 className="text-xl font-bold text-neon-cyan">
