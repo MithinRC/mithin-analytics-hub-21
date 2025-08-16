@@ -24,7 +24,7 @@ const projects = [
     category: "Analytics",
     color: "bg-green-500",
     githubUrl: "",
-    viewUrl: ""
+    viewUrl: "https://github.com/MithinRC/Electric-Vehicle-Analysis"
   },
   {
     id: 3,
