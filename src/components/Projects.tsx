@@ -18,7 +18,7 @@ const projects = [
   {
     id: 2,
     title: "Electric Vehicle Analytics Dashboard",
-    description: "Staff retention dashboard with DAX formulas for attrition and performance insights.",
+    description: "Interactive Power BI dashboard analyzing Electric Vehicle (EV) adoption trends across states, manufacturers, and models — includes KPIs, CAFV eligibility, and regional insights.",
     icon: BarChart3,
     tools: ["Power BI", "DAX", "Data Visualization"],
     category: "Analytics",
