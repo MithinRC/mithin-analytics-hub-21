@@ -48,7 +48,7 @@ export function About() {
                   <img 
                     src="/src/assets/data-analyst-icon.jpg" 
                     alt="Data Analytics" 
-                    className="w-16 h-16 object-cover rounded-full"
+                    className="w-full h-full object-cover rounded-full"
                   />
                 </div>
               </div>
