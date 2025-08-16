@@ -17,7 +17,7 @@ const projects = [
   },
   {
     id: 2,
-    title: "HR Analytics Dashboard",
+    title: "Electric Vehicle Analytics Dashboard",
     description: "Staff retention dashboard with DAX formulas for attrition and performance insights.",
     icon: BarChart3,
     tools: ["Power BI", "DAX", "Data Visualization"],
