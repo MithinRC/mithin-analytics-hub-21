@@ -42,15 +42,6 @@ export function About() {
                     />
                   </div>
                 </div>
-                
-                {/* Floating Icon */}
-                <div className="absolute -bottom-8 -right-8 w-28 h-28 bg-gradient-to-br from-accent to-teal rounded-full flex items-center justify-center shadow-glow animate-float border-4 border-white group-hover:scale-110 transition-transform duration-500">
-                  <img 
-                    src="/src/assets/data-analyst-icon.jpg" 
-                    alt="Data Analytics" 
-                    className="w-full h-full object-cover rounded-full"
-                  />
-                </div>
               </div>
             </div>
 
