@@ -47,7 +47,7 @@ export function Header() {
               <div className="absolute inset-0 bg-gradient-primary rounded-xl blur opacity-60 group-hover:opacity-80 transition-opacity" />
             </div>
             <div className="hidden sm:block">
-              <h1 className="text-xl font-bold text-neon-cyan">
+              <h1 className="text-xl font-bold text-white">
                 Mithin R C
               </h1>
               <p className="text-xs text-muted-foreground font-medium">Data Analyst</p>
