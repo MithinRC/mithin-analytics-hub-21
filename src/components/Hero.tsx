@@ -10,8 +10,8 @@ export function Hero() {
   };
 
   const downloadResume = () => {
-    // Open analytics hub resume
-    window.open("https://mithin-analytics-hub.lovable.app", "_blank");
+    // Open Google Drive resume link
+    window.open("https://drive.google.com/file/d/1j6bMYfp9QOwI79YeH3BqwDqcw9uwTvsP/view?usp=drive_link", "_blank");
   };
 
   return (
