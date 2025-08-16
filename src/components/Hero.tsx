@@ -90,7 +90,7 @@ export function Hero() {
                   <div className="relative group">
                     <div className="absolute -inset-1 bg-gradient-primary rounded-lg blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
                     <div className="relative bg-card/20 backdrop-blur-sm px-6 py-4 rounded-lg border border-white/10">
-                      <span className="text-xl md:text-2xl font-semibold bg-gradient-data bg-clip-text text-transparent">
+                      <span className="text-xl md:text-2xl font-semibold text-white">
                         📊 Actionable Business Insights
                       </span>
                     </div>
