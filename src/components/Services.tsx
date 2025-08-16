@@ -134,36 +134,6 @@ export function Services() {
             <div className="relative group">
               <div className="absolute -inset-1 bg-gradient-to-r from-accent via-teal to-accent rounded-3xl blur opacity-75 group-hover:opacity-100 transition-opacity duration-300" />
               <Card className="relative bg-gradient-accent text-white shadow-glow border-0">
-                <CardContent>
-                  <div className="flex items-center justify-center mb-8">
-                    <div className="w-24 h-24 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center border border-white/30">
-                      <span className="text-5xl">🚀</span>
-                    </div>
-                  </div>
-                  <h3 className="text-4xl font-bold mb-6">Ready to Transform Your Data?</h3>
-                  <p className="text-xl opacity-90 mb-10 max-w-2xl mx-auto leading-relaxed">
-                    Let's discuss how I can help you unlock insights from your data and drive your business forward.
-                  </p>
-                  <div className="flex flex-col sm:flex-row gap-6 justify-center">
-                    <button className="group px-10 py-4 bg-white text-accent font-semibold rounded-2xl hover:bg-gray-100 transition-all duration-300 hover:scale-105 shadow-lg hover:shadow-xl">
-                      <span className="flex items-center">
-                        Get Free Consultation
-                        <span className="ml-2 group-hover:translate-x-1 transition-transform">→</span>
-                      </span>
-                    </button>
-                    <button className="group px-10 py-4 border-2 border-white text-white font-semibold rounded-2xl hover:bg-white/10 transition-all duration-300 hover:scale-105 backdrop-blur-sm">
-                      <span className="flex items-center">
-                        View Portfolio
-                        <span className="ml-2 group-hover:translate-x-1 transition-transform">🔍</span>
-                      </span>
-                    </button>
-                  </div>
-                  
-                  {/* Floating elements */}
-                  <div className="absolute top-10 right-10 w-4 h-4 bg-white/20 rounded-full animate-float" />
-                  <div className="absolute bottom-10 left-10 w-6 h-6 bg-white/20 rounded-full animate-float-delayed" />
-                  <div className="absolute top-1/2 left-8 w-3 h-3 bg-white/20 rounded-full animate-float-slow" />
-                </CardContent>
               </Card>
             </div>
           </div>
