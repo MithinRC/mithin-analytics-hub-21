@@ -134,7 +134,7 @@ export function Services() {
             <div className="relative group">
               <div className="absolute -inset-1 bg-gradient-to-r from-accent via-teal to-accent rounded-3xl blur opacity-75 group-hover:opacity-100 transition-opacity duration-300" />
               <Card className="relative bg-gradient-accent text-white shadow-glow border-0">
-                <CardContent className="py-16">
+                <CardContent>
                   <div className="flex items-center justify-center mb-8">
                     <div className="w-24 h-24 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center border border-white/30">
                       <span className="text-5xl">🚀</span>
