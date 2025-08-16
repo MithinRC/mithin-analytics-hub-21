@@ -1,0 +1,225 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+:root {
+    --background: 210 25% 8%;
+    --foreground: 0 0% 96%;
+
+    --card: 210 20% 12%;
+    --card-foreground: 0 0% 96%;
+
+    --popover: 210 20% 12%;
+    --popover-foreground: 0 0% 96%;
+
+    --primary: 210 100% 60%;
+    --primary-foreground: 210 25% 8%;
+
+    --secondary: 210 20% 16%;
+    --secondary-foreground: 0 0% 96%;
+
+    --muted: 210 20% 16%;
+    --muted-foreground: 210 10% 70%;
+
+    --accent: 190 85% 55%;
+    --accent-foreground: 210 25% 8%;
+
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 96%;
+
+    --border: 210 20% 20%;
+    --input: 210 20% 16%;
+    --ring: 190 85% 55%;
+
+    /* Professional Dark Data Analyst Theme */
+    --data-blue: 210 100% 60%;
+    --data-blue-light: 210 85% 70%;
+    --data-blue-dark: 210 100% 45%;
+    --analytics-cyan: 190 85% 55%;
+    --analytics-cyan-light: 190 70% 70%;
+    --success-green: 142 76% 55%;
+    --warning-orange: 25 95% 65%;
+    --chart-purple: 260 85% 75%;
+    --neutral-slate: 210 15% 60%;
+    --dark-surface: 210 25% 10%;
+    --dark-surface-light: 210 20% 14%;
+    
+    /* Professional Dark Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--data-blue)), hsl(var(--data-blue-light)));
+    --gradient-accent: linear-gradient(135deg, hsl(var(--analytics-cyan)), hsl(var(--analytics-cyan-light)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--dark-surface)) 0%, hsl(var(--data-blue) / 0.3) 50%, hsl(var(--analytics-cyan) / 0.2) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)) 0%, hsl(var(--dark-surface-light)) 100%);
+    --gradient-data: linear-gradient(90deg, hsl(var(--data-blue)) 0%, hsl(var(--analytics-cyan)) 50%, hsl(var(--chart-purple)) 100%);
+    --gradient-dark-mesh: radial-gradient(circle at 20% 80%, hsl(var(--data-blue) / 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 20%, hsl(var(--analytics-cyan) / 0.3) 0%, transparent 50%);
+    
+    /* Professional Dark Shadows */
+    --shadow-soft: 0 2px 15px hsl(0 0% 0% / 0.4);
+    --shadow-medium: 0 4px 25px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 35px hsl(var(--analytics-cyan) / 0.4);
+    --shadow-card: 0 2px 20px hsl(0 0% 0% / 0.3);
+    --shadow-floating: 0 10px 40px hsl(0 0% 0% / 0.4);
+    --shadow-neon: 0 0 20px hsl(var(--data-blue) / 0.5), 0 0 40px hsl(var(--analytics-cyan) / 0.3);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 25% 8%;
+    --foreground: 0 0% 96%;
+
+    --card: 210 20% 12%;
+    --card-foreground: 0 0% 96%;
+
+    --popover: 210 20% 12%;
+    --popover-foreground: 0 0% 96%;
+
+    --primary: 210 100% 60%;
+    --primary-foreground: 210 25% 8%;
+
+    --secondary: 210 20% 16%;
+    --secondary-foreground: 0 0% 96%;
+
+    --muted: 210 20% 16%;
+    --muted-foreground: 210 10% 70%;
+
+    --accent: 190 85% 55%;
+    --accent-foreground: 210 25% 8%;
+
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 96%;
+
+    --border: 210 20% 20%;
+    --input: 210 20% 16%;
+    --ring: 190 85% 55%;
+
+    /* Dark Professional Data Analyst Colors */
+    --data-blue: 210 100% 60%;
+    --data-blue-light: 210 85% 70%;
+    --data-blue-dark: 210 100% 45%;
+    --analytics-cyan: 190 85% 55%;
+    --analytics-cyan-light: 190 70% 70%;
+    --success-green: 142 76% 55%;
+    --warning-orange: 25 95% 65%;
+    --chart-purple: 260 85% 75%;
+    --dark-surface: 210 25% 10%;
+    --dark-surface-light: 210 20% 14%;
+    
+    /* Dark Enhanced Professional Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--data-blue)), hsl(var(--data-blue-light)));
+    --gradient-accent: linear-gradient(135deg, hsl(var(--analytics-cyan)), hsl(var(--analytics-cyan-light)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--dark-surface)) 0%, hsl(var(--data-blue) / 0.3) 50%, hsl(var(--analytics-cyan) / 0.2) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)) 0%, hsl(var(--dark-surface-light)) 100%);
+    --gradient-data: linear-gradient(90deg, hsl(var(--data-blue)) 0%, hsl(var(--analytics-cyan)) 50%, hsl(var(--chart-purple)) 100%);
+    --gradient-dark-mesh: radial-gradient(circle at 20% 80%, hsl(var(--data-blue) / 0.3) 0%, transparent 50%), radial-gradient(circle at 80% 20%, hsl(var(--analytics-cyan) / 0.3) 0%, transparent 50%);
+    
+    /* Dark Professional Shadows */
+    --shadow-soft: 0 2px 15px hsl(0 0% 0% / 0.4);
+    --shadow-medium: 0 4px 25px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 35px hsl(var(--analytics-cyan) / 0.4);
+    --shadow-card: 0 2px 20px hsl(0 0% 0% / 0.3);
+    --shadow-floating: 0 10px 40px hsl(0 0% 0% / 0.4);
+    --shadow-neon: 0 0 20px hsl(var(--data-blue) / 0.5), 0 0 40px hsl(var(--analytics-cyan) / 0.3);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter antialiased;
+    scroll-behavior: smooth;
+    background-image: var(--gradient-dark-mesh);
+    background-attachment: fixed;
+  }
+  
+  /* Professional dark typography enhancement */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-poppins font-semibold tracking-tight;
+  }
+  
+  /* Dark theme data visualization color classes */
+  .data-viz-blue { color: hsl(var(--data-blue)); }
+  .data-viz-cyan { color: hsl(var(--analytics-cyan)); }
+  .data-viz-green { color: hsl(var(--success-green)); }
+  .data-viz-purple { color: hsl(var(--chart-purple)); }
+  .data-viz-orange { color: hsl(var(--warning-orange)); }
+  
+  /* Professional dark gradient backgrounds */
+  .bg-gradient-data { background: var(--gradient-data); }
+  .bg-gradient-card { background: var(--gradient-card); }
+  .bg-gradient-hero { background: var(--gradient-hero); }
+  .bg-gradient-dark-mesh { background: var(--gradient-dark-mesh); }
+  
+  /* Neon effects for dark theme */
+  .text-neon-blue { 
+    color: hsl(var(--data-blue)); 
+    text-shadow: 0 0 10px hsl(var(--data-blue) / 0.5);
+  }
+  .text-neon-cyan { 
+    color: hsl(var(--analytics-cyan)); 
+    text-shadow: 0 0 10px hsl(var(--analytics-cyan) / 0.5);
+  }
+  .shadow-neon { box-shadow: var(--shadow-neon); }
+  
+  /* Dark surface utilities */
+  .bg-dark-surface { background-color: hsl(var(--dark-surface)); }
+  .bg-dark-surface-light { background-color: hsl(var(--dark-surface-light)); }
+}
+
+/* Animation Utilities */
+@layer utilities {
+  .animation-delay-100 {
+    animation-delay: 0.1s;
+  }
+  
+  .animation-delay-200 {
+    animation-delay: 0.2s;
+  }
+  
+  .animation-delay-400 {
+    animation-delay: 0.4s;
+  }
+  
+  .animation-delay-600 {
+    animation-delay: 0.6s;
+  }
+  
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+}
