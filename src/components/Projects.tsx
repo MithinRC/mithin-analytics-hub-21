@@ -23,7 +23,7 @@ const projects = [
     tools: ["Power BI", "DAX", "Data Visualization"],
     category: "Analytics",
     color: "bg-green-500",
-    githubUrl: "",
+    githubUrl: "https://github.com/MithinRC/Electric-Vehicle-Analysis",
     viewUrl: "https://github.com/MithinRC/Electric-Vehicle-Analysis"
   },
   {
