@@ -18,52 +18,50 @@ export function Hero() {
     <section id="home" className="relative min-h-screen flex items-center overflow-hidden">
       {/* Ultra Modern Background with Mesh Gradient */}
       <div className="absolute inset-0">
-        {/* Base Background */}
+        {/* Professional Background */}
         <div 
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105 animate-slow-zoom"
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105"
           style={{ backgroundImage: `url(${heroBg})` }}
         />
         
-        {/* Professional Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-hero" />
-        <div className="absolute inset-0 bg-gradient-to-tl from-data-blue/10 via-transparent to-analytics-cyan/10" />
+        {/* Professional Data Analyst Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-900/95 via-slate-800/90 to-slate-900/95" />
+        <div className="absolute inset-0 bg-gradient-to-tl from-blue-900/20 via-transparent to-cyan-900/15" />
         
-        {/* Professional Data Visualization Background */}
-        <div className="absolute inset-0 opacity-20">
-          <div className="absolute top-0 -left-4 w-72 h-72 bg-data-blue rounded-full mix-blend-multiply filter blur-xl animate-blob" />
-          <div className="absolute top-0 -right-4 w-72 h-72 bg-analytics-cyan rounded-full mix-blend-multiply filter blur-xl animate-blob animation-delay-2000" />
-          <div className="absolute -bottom-8 left-20 w-72 h-72 bg-chart-purple rounded-full mix-blend-multiply filter blur-xl animate-blob animation-delay-4000" />
+        {/* Subtle Professional Accents */}
+        <div className="absolute inset-0 opacity-15">
+          <div className="absolute top-0 -left-4 w-64 h-64 bg-blue-600 rounded-full mix-blend-multiply filter blur-2xl animate-pulse" />
+          <div className="absolute top-0 -right-4 w-64 h-64 bg-cyan-600 rounded-full mix-blend-multiply filter blur-2xl animate-pulse animation-delay-2000" />
+          <div className="absolute -bottom-8 left-20 w-64 h-64 bg-slate-600 rounded-full mix-blend-multiply filter blur-2xl animate-pulse animation-delay-4000" />
         </div>
         
-        {/* Floating Particles */}
-        <div className="absolute inset-0">
-          {[...Array(15)].map((_, i) => (
+        {/* Subtle Data Visualization Elements */}
+        <div className="absolute inset-0 opacity-10">
+          {[...Array(8)].map((_, i) => (
             <div
               key={i}
-              className={`absolute w-2 h-2 bg-white/20 rounded-full animate-float-particle`}
+              className={`absolute w-1 h-1 bg-blue-300/40 rounded-full animate-pulse`}
               style={{
                 left: `${Math.random() * 100}%`,
                 top: `${Math.random() * 100}%`,
-                animationDelay: `${Math.random() * 8}s`,
-                animationDuration: `${8 + Math.random() * 4}s`
+                animationDelay: `${Math.random() * 4}s`,
+                animationDuration: `${4 + Math.random() * 2}s`
               }}
             />
           ))}
         </div>
         
-        {/* Neural Network Pattern */}
-        <div className="absolute inset-0 opacity-10">
+        {/* Professional Grid Pattern */}
+        <div className="absolute inset-0 opacity-5">
           <svg className="w-full h-full" viewBox="0 0 400 400">
             <defs>
-              <pattern id="neural" x="0" y="0" width="50" height="50" patternUnits="userSpaceOnUse">
-                <circle cx="25" cy="25" r="1" fill="currentColor" className="text-white animate-pulse">
-                  <animate attributeName="r" values="1;2;1" dur="3s" repeatCount="indefinite" />
-                </circle>
-                <line x1="25" y1="25" x2="45" y2="15" stroke="currentColor" strokeWidth="0.5" className="text-white/30" />
-                <line x1="25" y1="25" x2="35" y2="45" stroke="currentColor" strokeWidth="0.5" className="text-white/30" />
+              <pattern id="professional-grid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+                <circle cx="20" cy="20" r="0.5" fill="currentColor" className="text-blue-300" />
+                <line x1="20" y1="20" x2="35" y2="15" stroke="currentColor" strokeWidth="0.3" className="text-blue-200/20" />
+                <line x1="20" y1="20" x2="25" y2="35" stroke="currentColor" strokeWidth="0.3" className="text-cyan-200/20" />
               </pattern>
             </defs>
-            <rect width="100%" height="100%" fill="url(#neural)" />
+            <rect width="100%" height="100%" fill="url(#professional-grid)" />
           </svg>
         </div>
       </div>
