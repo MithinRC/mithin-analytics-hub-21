@@ -175,7 +175,7 @@ export function Hero() {
                       </div>
                     </div>
                     <div className="text-center group">
-                      <div className="text-3xl font-bold text-analytics-cyan mb-1 group-hover:scale-110 transition-transform">8+</div>
+                      <div className="text-3xl font-bold text-white mb-1 group-hover:scale-110 transition-transform">8+</div>
                       <div className="text-xs text-white/70">Tech Tools</div>
                       <div className="w-full bg-white/10 rounded-full h-1 mt-2">
                         <div className="bg-analytics-cyan h-1 rounded-full w-5/6 animate-pulse animation-delay-200" />
