@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X, Mail, Database } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { ThemeToggle } from "@/components/ui/theme-toggle";
 
 const navigation = [
   { name: "Home", href: "#home" },
@@ -70,9 +71,12 @@ export function Header() {
 
           {/* Action Buttons */}
           <div className="flex items-center space-x-4">
+            <ThemeToggle />
+            
             <Button 
               onClick={() => scrollToSection(null, "#contact")}
-              className="bg-gradient-primary hover:bg-gradient-accent text-white font-semibold px-6 py-2 rounded-xl shadow-neon transition-all duration-300 hover:scale-105"
+              variant="gradient"
+              className="font-semibold px-6 py-2 rounded-xl"
             >
               <Mail className="w-4 h-4 mr-2" />
               Hire Me
