@@ -35,7 +35,7 @@ const projects = [
     category: "Finance",
     color: "bg-purple-500",
     githubUrl: "https://github.com/MithinRC/Personal-Financial-Dashboard",
-    viewUrl: "https://1drv.ms/x/c/d65016be5a2cc144/EfCfgmHIMpFFqYW41jTikjIBEGG3HegJMYSQ5wuDm9vbww?e=aA7lGJ&nav=MTVfezlGQjRDQzlFLTJBRDctNDRGRi05Qjk3LUU3N0U4NEEyODhGMX0"
+    viewUrl: "https://github.com/MithinRC/Personal-Financial-Dashboard"
   },
   {
     id: 4,
