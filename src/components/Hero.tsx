@@ -11,7 +11,7 @@ export function Hero() {
 
   const downloadResume = () => {
     // Open Google Drive resume link
-    window.open("https://drive.google.com/file/d/1GDrWUkvxDtVf-QDgDff3a0V2jobgI0a9/view?usp=sharing", "_blank");
+    window.open("https://drive.google.com/file/d/1N4fm2xCk3hUMeiFOdP6yXQw1bnk1d-4e/view?usp=sharing", "_blank");
   };
 
   return (
